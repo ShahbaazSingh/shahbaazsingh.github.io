@@ -13158,6 +13158,66 @@ window.CHINESE_VOCABULARY = {
       "pinyin": "èr",
       "meaning": "two; used in numbers and ordinals",
       "inDeck": false
+    },
+    {
+      "word": "盏",
+      "pinyin": "zhǎn",
+      "meaning": "classifier for lamps",
+      "inDeck": false
+    },
+    {
+      "word": "首",
+      "pinyin": "shǒu",
+      "meaning": "classifier for songs and poems",
+      "inDeck": false
+    },
+    {
+      "word": "收到",
+      "pinyin": "shōudào",
+      "meaning": "to receive",
+      "inDeck": false
+    },
+    {
+      "word": "遛狗",
+      "pinyin": "liù gǒu",
+      "meaning": "walk the dog",
+      "inDeck": false
+    },
+    {
+      "word": "待",
+      "pinyin": "dāi",
+      "meaning": "stay",
+      "inDeck": false
+    },
+    {
+      "word": "希望",
+      "pinyin": "xīwàng",
+      "meaning": "hope",
+      "inDeck": false
+    },
+    {
+      "word": "久",
+      "pinyin": "jiǔ",
+      "meaning": "long duration",
+      "inDeck": false
+    },
+    {
+      "word": "迟到",
+      "pinyin": "chídào",
+      "meaning": "be late",
+      "inDeck": false
+    },
+    {
+      "word": "这样",
+      "pinyin": "zhèyàng",
+      "meaning": "this way; like this",
+      "inDeck": false
+    },
+    {
+      "word": "时间不早了",
+      "pinyin": "shíjiān bù zǎo le",
+      "meaning": "it's getting late",
+      "inDeck": false
     }
   ]
 };

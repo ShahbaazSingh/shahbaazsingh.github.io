@@ -3886,1182 +3886,2126 @@ window.CHINESE_EXPLANATIONS = {
     "太": {
       "definition": "too; excessively; 太 + adjective + 了",
       "pinyin": "tài",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "今天太热了。",
+        "en": "It's too hot today."
+      }
     },
     "汉字": {
       "definition": "Chinese character",
       "pinyin": "hànzì",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我每天写汉字。",
+        "en": "I write Chinese characters every day."
+      }
     },
     "试": {
       "definition": "To try",
       "pinyin": "shì",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我想试一下儿。",
+        "en": "I'd like to try."
+      }
     },
     "菜": {
       "definition": "Dish; Cousine",
       "pinyin": "caì",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "这个菜很好吃。",
+        "en": "This dish is delicious."
+      }
     },
     "种": {
       "definition": "Type; Kind",
       "pinyin": "zhǒng",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "你喜欢哪种茶？",
+        "en": "What kind of tea do you like?"
+      }
     },
     "披萨": {
       "definition": "Pizza",
       "pinyin": "pīsà",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我们晚上吃披萨。",
+        "en": "We're having pizza tonight."
+      }
     },
     "汉堡": {
       "definition": "Hamburger",
       "pinyin": "hànbǎo",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我想吃汉堡。",
+        "en": "I'd like a hamburger."
+      }
     },
     "好吃": {
       "definition": "Tasty",
       "pinyin": "hǎochī",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "这个蛋糕很好吃。",
+        "en": "This cake is delicious."
+      }
     },
     "推荐": {
       "definition": "To recommend",
       "pinyin": "tuījiàn",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "你推荐什么菜？",
+        "en": "What dish do you recommend?"
+      }
     },
     "好喝": {
       "definition": "Delicious (for drinks)",
       "pinyin": "hǎohē",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "这个果汁很好喝。",
+        "en": "This juice tastes good."
+      }
     },
     "沙拉": {
       "definition": "Salad",
       "pinyin": "shālā",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我要一份沙拉。",
+        "en": "I'd like a salad."
+      }
     },
     "有一些": {
       "definition": "Some of (some xyz)",
       "pinyin": "yoǔyìxiē",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "这里有一些旧书。",
+        "en": "There are some old books here."
+      }
     },
     "有些": {
       "definition": "some of (some xyz)",
       "pinyin": "yoǔxiē",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "有些学生喜欢音乐。",
+        "en": "Some students like music."
+      }
     },
     "酱": {
       "definition": "Sauce; Paste",
       "pinyin": "jiàng",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我喜欢这个酱。",
+        "en": "I like this sauce."
+      }
     },
     "三明治": {
       "definition": "Sandwich",
       "pinyin": "sānmíngzhì",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我中午吃三明治。",
+        "en": "I eat a sandwich at noon."
+      }
     },
     "做": {
       "definition": "To make; to do",
       "pinyin": "zuò",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "你在做什么？",
+        "en": "What are you doing?"
+      }
     },
     "意面": {
       "definition": "Pasta",
       "pinyin": "yìmiàn",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我想吃意面。",
+        "en": "I'd like some pasta."
+      }
     },
     "觉得": {
       "definition": "To think that/ to feel that",
       "pinyin": "júede",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我觉得这里很安静。",
+        "en": "I think it's quiet here."
+      }
     },
     "工作": {
       "definition": "To work",
       "pinyin": "gōngzuò",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "他在银行工作。",
+        "en": "He works at a bank."
+      }
     },
     "开会": {
       "definition": "To have a meeting",
       "pinyin": "kāihuì",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我们下午开会。",
+        "en": "We have a meeting this afternoon."
+      }
     },
     "正在": {
       "definition": "Used to express an ongoing action",
       "pinyin": "zhèngzài",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "她正在做饭。",
+        "en": "She is cooking right now."
+      }
     },
     "打电话": {
       "definition": "To make a phone call",
       "pinyin": "dǎdiànhuà",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我给妈妈打电话。",
+        "en": "I call my mother."
+      }
     },
     "说话": {
       "definition": "To speak; to talk",
       "pinyin": "shuōhuà",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "请慢慢说话。",
+        "en": "Please speak slowly."
+      }
     },
     "动": {
       "definition": "To move",
       "pinyin": "dòng",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "别动！",
+        "en": "Don't move!"
+      }
     },
     "别": {
       "definition": "Don’t….",
       "pinyin": "bié",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "别忘记带手机。",
+        "en": "Don't forget to bring your phone."
+      }
     },
     "进来": {
       "definition": "To come in",
       "pinyin": "jínlái",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "请进来坐。",
+        "en": "Please come in and sit down."
+      }
     },
     "笑": {
       "definition": "To smile",
       "pinyin": "xiào",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "大家都笑了。",
+        "en": "Everyone laughed."
+      }
     },
     "跑": {
       "definition": "To run away; To run; To escape",
       "pinyin": "pǎo",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "他跑得很快。",
+        "en": "He runs very fast."
+      }
     },
     "做饭": {
       "definition": "To cook; prepare meal",
       "pinyin": "zuòfàn",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "爸爸在厨房做饭。",
+        "en": "Dad is cooking in the kitchen."
+      }
     },
     "找": {
       "definition": "To look for; to seek; to try to find",
       "pinyin": "zhǎo",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我在找我的手机。",
+        "en": "I'm looking for my phone."
+      }
     },
     "钱包": {
       "definition": "Wallet",
       "pinyin": "qiánbāo",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我的钱包在包里。",
+        "en": "My wallet is in my bag."
+      }
     },
     "唱歌": {
       "definition": "To sing",
       "pinyin": "chànggē",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "她喜欢唱歌。",
+        "en": "She likes singing."
+      }
     },
     "洗澡": {
       "definition": "To take a shower; to bathe",
       "pinyin": "xǐzǎo",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我晚上洗澡。",
+        "en": "I take a shower at night."
+      }
     },
     "开车": {
       "definition": "To drive a car/train/etc",
       "pinyin": "kāichē",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "爸爸开车上班。",
+        "en": "Dad drives to work."
+      }
     },
     "一边": {
       "definition": "while; 一边 A 一边 B",
       "pinyin": "yìbiān",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我一边喝茶一边看书。",
+        "en": "I drink tea while reading."
+      }
     },
     "走路": {
       "definition": "To walk",
       "pinyin": "zǒulù",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我每天走路上学。",
+        "en": "I walk to school every day."
+      }
     },
     "北京": {
       "definition": "Beijing, China (North : Capital City)",
       "pinyin": "běijīng",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我想去北京旅行。",
+        "en": "I'd like to travel to Beijing."
+      }
     },
     "上海": {
       "definition": "Shanghai (Top : Sea)",
       "pinyin": "shànghǎi",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "她在上海工作。",
+        "en": "She works in Shanghai."
+      }
     },
     "从": {
       "definition": "From; Through; Via",
       "pinyin": "cóng",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我从学校回家。",
+        "en": "I go home from school."
+      }
     },
     "机场": {
       "definition": "Airport",
       "pinyin": "jīchǎng",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我们去机场接朋友。",
+        "en": "We go to the airport to pick up a friend."
+      }
     },
     "酒店": {
       "definition": "Hotel (Alcohol : Shop)",
       "pinyin": "jǐudiàn",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "酒店离机场很近。",
+        "en": "The hotel is close to the airport."
+      }
     },
     "出": {
       "definition": "To go out of",
       "pinyin": "chū",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "他出了门。",
+        "en": "He went out the door."
+      }
     },
     "前": {
       "definition": "(of time) before",
       "pinyin": "qián",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "吃饭前请洗手。",
+        "en": "Please wash your hands before eating."
+      }
     },
     "后": {
       "definition": "(Of time) after",
       "pinyin": "hoù",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "下班后我去跑步。",
+        "en": "I go running after work."
+      }
     },
     "飞机": {
       "definition": "Airplane",
       "pinyin": "fēijī",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我们坐飞机去北京。",
+        "en": "We fly to Beijing."
+      }
     },
     "先": {
       "definition": "First(placed to indicate action to do first)",
       "pinyin": "xiān",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我们先吃饭吧。",
+        "en": "Let's eat first."
+      }
     },
     "机票": {
       "definition": "Plane ticket (Machine:Ticket)",
       "pinyin": "jīpiaò",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我买了两张机票。",
+        "en": "I bought two plane tickets."
+      }
     },
     "行李": {
       "definition": "Luggage (Go/Walk/Move/Travel : Fruit tree)",
       "pinyin": "xíngli",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我的行李很重。",
+        "en": "My luggage is heavy."
+      }
     },
     "托运": {
       "definition": "To check (baggage)",
       "pinyin": "tūoyùn",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "这个包需要托运吗？",
+        "en": "Does this bag need to be checked?"
+      }
     },
     "取": {
       "definition": "To pick up; fetch; to get",
       "pinyin": "qǔ",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我去银行取钱。",
+        "en": "I go to the bank to withdraw money."
+      }
     },
     "门票": {
       "definition": "Entry ticket",
       "pinyin": "ménpiào",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "门票多少钱？",
+        "en": "How much is an admission ticket?"
+      }
     },
     "公斤": {
       "definition": "Kilograms",
       "pinyin": "gōngjīn",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "这个西瓜有三公斤。",
+        "en": "This watermelon weighs three kilograms."
+      }
     },
     "长城": {
       "definition": "Great wall of China",
       "pinyin": "chángchéng",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我们明天去看长城。",
+        "en": "We're going to see the Great Wall tomorrow."
+      }
     },
     "昨天": {
       "definition": "Yesterday",
       "pinyin": "zuòtiān",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "昨天我很忙。",
+        "en": "I was busy yesterday."
+      }
     },
     "忙": {
       "definition": "Busy",
       "pinyin": "máng",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "你今天忙吗？",
+        "en": "Are you busy today?"
+      }
     },
     "前天": {
       "definition": "Day before yesterday",
       "pinyin": "qiántiān",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "前天我去了图书馆。",
+        "en": "I went to the library the day before yesterday."
+      }
     },
     "高兴": {
       "definition": "Happy; Glad",
       "pinyin": "gāoxìng",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "认识你很高兴。",
+        "en": "Nice to meet you."
+      }
     },
     "书包": {
       "definition": "Book bag",
       "pinyin": "shūbaō",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "书包在椅子上。",
+        "en": "The schoolbag is on the chair."
+      }
     },
     "见": {
       "definition": "To meet",
       "pinyin": "jiàn",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "明天见！",
+        "en": "See you tomorrow!"
+      }
     },
     "带": {
       "definition": "To carry; to bring",
       "pinyin": "dài",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "请带一瓶水。",
+        "en": "Please bring a bottle of water."
+      }
     },
     "了": {
       "definition": "Used after verb to indicate completion of action; Used in end of sentence to indicate a change of situation or state",
       "pinyin": "le",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我买了新书。",
+        "en": "I bought a new book."
+      }
     },
     "本": {
       "definition": "Measure word for books",
       "pinyin": "běn",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我有三本书。",
+        "en": "I have three books."
+      }
     },
     "地图": {
       "definition": "Map",
       "pinyin": "dìtú",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "你有地图吗？",
+        "en": "Do you have a map?"
+      }
     },
     "车票": {
       "definition": "Vehicle ticket",
       "pinyin": "chēpiào",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我买了两张车票。",
+        "en": "I bought two travel tickets."
+      }
     },
     "找到": {
       "definition": "To find",
       "pinyin": "zhǎodào",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我找到我的钱包了。",
+        "en": "I've found my wallet."
+      }
     },
     "记住": {
       "definition": "To remember; to bear in mind",
       "pinyin": "jìzhù",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "请记住我的名字。",
+        "en": "Please remember my name."
+      }
     },
     "地方": {
       "definition": "Place",
       "pinyin": "dìfang",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "这是一个很安静的地方。",
+        "en": "This is a very quiet place."
+      }
     },
     "山": {
       "definition": "Mountain",
       "pinyin": "shān",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "那边有一座山。",
+        "en": "There is a mountain over there."
+      }
     },
     "准备": {
       "definition": "To be ready; to prepare",
       "pinyin": "zhǔnbèi",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我准备去上班。",
+        "en": "I'm getting ready to go to work."
+      }
     },
     "看见": {
       "definition": "To see; to catch sight of",
       "pinyin": "kànjiàn",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我看见了我的老师。",
+        "en": "I saw my teacher."
+      }
     },
     "很多": {
       "definition": "A lot of",
       "pinyin": "hěndūo",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "公园里有很多人。",
+        "en": "There are many people in the park."
+      }
     },
     "树": {
       "definition": "Tree",
       "pinyin": "shù",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "学校前面有一棵树。",
+        "en": "There is a tree in front of the school."
+      }
     },
     "半": {
       "definition": "Half",
       "pinyin": "bàn",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "现在八点半。",
+        "en": "It's eight thirty now."
+      }
     },
     "页": {
       "definition": "Pages",
       "pinyin": "yè",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "请看第十页。",
+        "en": "Please look at page ten."
+      }
     },
     "路上": {
       "definition": "On the road; on the way",
       "pinyin": "lùshang",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我在回家的路上。",
+        "en": "I'm on my way home."
+      }
     },
     "身上": {
       "definition": "On one person; on one’s body",
       "pinyin": "shēnshàng",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我身上没有钱。",
+        "en": "I don't have any money on me."
+      }
     },
     "地上": {
       "definition": "On the ground",
       "pinyin": "dìshang",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "地上有一本书。",
+        "en": "There is a book on the ground."
+      }
     },
     "车上": {
       "definition": "In the vehicle",
       "pinyin": "chēshàng",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我在车上看书。",
+        "en": "I read on the bus."
+      }
     },
     "穷": {
       "definition": "Poor; Destitute",
       "pinyin": "qióng",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "他小时候家里很穷。",
+        "en": "His family was poor when he was young."
+      }
     },
     "胖": {
       "definition": "Fat",
       "pinyin": "pàng",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "这只猫很胖。",
+        "en": "This cat is fat."
+      }
     },
     "比": {
       "definition": "Placed between verbs or nouns to indicate comparison such as “more than”",
       "pinyin": "bǐ",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "哥哥比我高。",
+        "en": "My older brother is taller than me."
+      }
     },
     "老": {
       "definition": "Old; aged",
       "pinyin": "lǎo",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "这棵树很老了。",
+        "en": "This tree is very old."
+      }
     },
     "矮": {
       "definition": "short",
       "pinyin": "aǐ",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "这张桌子很矮。",
+        "en": "This table is low."
+      }
     },
     "高": {
       "definition": "Tall",
       "pinyin": "gāo",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "那座山很高。",
+        "en": "That mountain is tall."
+      }
     },
     "瘦": {
       "definition": "Thin; Skinny",
       "pinyin": "shoù",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "这只猫很瘦。",
+        "en": "This cat is thin."
+      }
     },
     "没有": {
       "definition": "Placed between words and nouns to indicate comparison such as: ..to not be as..",
       "pinyin": "méiyoǔ",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我没有他高。",
+        "en": "I'm not as tall as he is."
+      }
     },
     "年轻": {
       "definition": "Young",
       "pinyin": "niánqīng",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我们的老师很年轻。",
+        "en": "Our teacher is young."
+      }
     },
     "爱好": {
       "definition": "Hobbies",
       "pinyin": "aìhào",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我的爱好是画画。",
+        "en": "My hobby is drawing."
+      }
     },
     "习惯": {
       "definition": "habit; custom; to be accustomed to",
       "pinyin": "xíguàn",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我习惯早起。",
+        "en": "I'm used to getting up early."
+      }
     },
     "家人": {
       "definition": "Family members",
       "pinyin": "jiārén",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我和家人一起吃饭。",
+        "en": "I eat with my family."
+      }
     },
     "一样": {
       "definition": "Alike; same",
       "pinyin": "yíyàng",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我们的书包一样。",
+        "en": "Our schoolbags are the same."
+      }
     },
     "想法": {
       "definition": "Idea; thought",
       "pinyin": "xiǎngfǎ",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "你的想法很好。",
+        "en": "Your idea is good."
+      }
     },
     "家庭": {
       "definition": "Family; Household",
       "pinyin": "jīatíng",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "他们有一个幸福的家庭。",
+        "en": "They have a happy family."
+      }
     },
     "最": {
       "definition": "Superlative before an adjective to describe a superlative like the most/worst/biggest/etc",
       "pinyin": "zuì",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我最喜欢春天。",
+        "en": "I like spring best."
+      }
     },
     "知识": {
       "definition": "Knowledge",
       "pinyin": "zhīshi",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我们在学校学习知识。",
+        "en": "We acquire knowledge at school."
+      }
     },
     "重要": {
       "definition": "Important",
       "pinyin": "zhòngyào",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "学习很重要。",
+        "en": "Learning is important."
+      }
     },
     "有用": {
       "definition": "useful",
       "pinyin": "yǒuyòng",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "这本书很有用。",
+        "en": "This book is useful."
+      }
     },
     "家务": {
       "definition": "House chores; house work",
       "pinyin": "jiāwù",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我们一起做家务。",
+        "en": "We do housework together."
+      }
     },
     "白天": {
       "definition": "Daytime",
       "pinyin": "baítiān",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我白天工作。",
+        "en": "I work during the day."
+      }
     },
     "汉语": {
       "definition": "Chinese language",
       "pinyin": "hànyǔ",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我在学汉语。",
+        "en": "I'm learning Chinese."
+      }
     },
     "去年": {
       "definition": "Last year",
       "pinyin": "qùnián",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "去年我去了上海。",
+        "en": "I went to Shanghai last year."
+      }
     },
     "困": {
       "definition": "Sleepy",
       "pinyin": "kùn",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我现在很困。",
+        "en": "I'm sleepy now."
+      }
     },
     "饿": {
       "definition": "Hungry",
       "pinyin": "è",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我饿了，想吃饭。",
+        "en": "I'm hungry and want to eat."
+      }
     },
     "电": {
       "definition": "Power; Electricity",
       "pinyin": "diàn",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "手机没电了。",
+        "en": "The phone has run out of power."
+      }
     },
     "渴": {
       "definition": "Thirsty",
       "pinyin": "kě",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我渴了，想喝水。",
+        "en": "I'm thirsty and want water."
+      }
     },
     "病": {
       "definition": "To fall ill; sickness; illness; disease",
       "pinyin": "bìng",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "他的病好了。",
+        "en": "He has recovered from his illness."
+      }
     },
     "看病": {
       "definition": "To see or consult a doctor",
       "pinyin": "kànbìng",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我去医院看病。",
+        "en": "I'm going to the hospital to see a doctor."
+      }
     },
     "口": {
       "definition": "Mouthful or mouth (a bite)",
       "pinyin": "koǔ",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我喝了一口水。",
+        "en": "I took a sip of water."
+      }
     },
     "最好": {
       "definition": "had better; it would be best",
       "pinyin": "zuìhaǒ",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "你最好早点儿睡觉。",
+        "en": "You'd better go to bed earlier."
+      }
     },
     "病人": {
       "definition": "Patient",
       "pinyin": "bìngrén",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "医生在看病人。",
+        "en": "The doctor is seeing a patient."
+      }
     },
     "坐下": {
       "definition": "To take a seat",
       "pinyin": "zuòxia",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "请坐下。",
+        "en": "Please sit down."
+      }
     },
     "马上": {
       "definition": "Immediately; right away",
       "pinyin": "mǎshang",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我马上回来。",
+        "en": "I'll be right back."
+      }
     },
     "家里": {
       "definition": "At home; in the house",
       "pinyin": "jiāli",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我妈妈在家里。",
+        "en": "My mother is at home."
+      }
     },
     "那边": {
       "definition": "Over there; that side",
       "pinyin": "nàbiān",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "银行在那边。",
+        "en": "The bank is over there."
+      }
     },
     "这边": {
       "definition": "Over here",
       "pinyin": "zhèbiān",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "请到这边来。",
+        "en": "Please come over here."
+      }
     },
     "坏": {
       "definition": "Bad; Harmful",
       "pinyin": "huài",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我的手机坏了。",
+        "en": "My phone is broken."
+      }
     },
     "女生": {
       "definition": "Female student",
       "pinyin": "nǔshēng",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "那个女生是我的同学。",
+        "en": "That female student is my classmate."
+      }
     },
     "男生": {
       "definition": "Male student",
       "pinyin": "nánshēng",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "那个男生喜欢篮球。",
+        "en": "That male student likes basketball."
+      }
     },
     "脏": {
       "definition": "Dirty",
       "pinyin": "zāng",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我的鞋很脏。",
+        "en": "My shoes are dirty."
+      }
     },
     "放": {
       "definition": "To put; to place; to put in",
       "pinyin": "fàng",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "请放在桌子上。",
+        "en": "Please put it on the table."
+      }
     },
     "累": {
       "definition": "Tired",
       "pinyin": "leì",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "今天我很累。",
+        "en": "I'm tired today."
+      }
     },
     "的时候": {
       "definition": "When; Used to indicate the time when an action occurs",
       "pinyin": "deshíhou",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "下雨的时候我在家看书。",
+        "en": "When it rains, I read at home."
+      }
     },
     "生病": {
       "definition": "To fall sick",
       "pinyin": "shēngbìng",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "他昨天生病了。",
+        "en": "He got sick yesterday."
+      }
     },
     "放假": {
       "definition": "To have a vacation",
       "pinyin": "fàngjià",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "学校下个星期放假。",
+        "en": "School is on break next week."
+      }
     },
     "关上": {
       "definition": "To close; to turn off",
       "pinyin": "guānshang",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "请关上门。",
+        "en": "Please close the door."
+      }
     },
     "洗": {
       "definition": "to wash; bath",
       "pinyin": "xǐ",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我去洗手。",
+        "en": "I'm going to wash my hands."
+      }
     },
     "接电话": {
       "definition": "To pick up phone call; to answer phone",
       "pinyin": "jīediànhuà",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "他正在接电话。",
+        "en": "He's answering a phone call."
+      }
     },
     "身体": {
       "definition": "Body",
       "pinyin": "shēntǐ",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "爷爷的身体很好。",
+        "en": "Grandpa is in good health."
+      }
     },
     "手": {
       "definition": "hand",
       "pinyin": "shoǔ",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我的手很冷。",
+        "en": "My hands are cold."
+      }
     },
     "脸": {
       "definition": "face",
       "pinyin": "liǎn",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我每天早上洗脸。",
+        "en": "I wash my face every morning."
+      }
     },
     "小孩儿": {
       "definition": "child",
       "pinyin": "xiǎoháir",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "公园里有很多小孩儿。",
+        "en": "There are many children in the park."
+      }
     },
     "有的": {
       "definition": "There are some",
       "pinyin": "yoǔde",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "有的学生喜欢跑步。",
+        "en": "Some students like running."
+      }
     },
     "网上": {
       "definition": "online; on the internet",
       "pinyin": "wǎnghshang",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我在网上买书。",
+        "en": "I buy books online."
+      }
     },
     "老人": {
       "definition": "Old people",
       "pinyin": "lǎorén",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "那个老人每天来公园。",
+        "en": "That older person comes to the park every day."
+      }
     },
     "忘记": {
       "definition": "Forget",
       "pinyin": "wàngjì",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我忘记他的名字了。",
+        "en": "I've forgotten his name."
+      }
     },
     "远": {
       "definition": "far; distant",
       "pinyin": "yuǎn",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "学校离我家很远。",
+        "en": "School is far from my home."
+      }
     },
     "声音": {
       "definition": "Sound",
       "pinyin": "shēngyīn",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "她的声音很好听。",
+        "en": "Her voice sounds lovely."
+      }
     },
     "听见": {
       "definition": "To hear",
       "pinyin": "tīngjiàn",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "你听见了吗？",
+        "en": "Did you hear it?"
+      }
     },
     "话": {
       "definition": "Words; talk",
       "pinyin": "huà",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我明白你的话。",
+        "en": "I understand what you said."
+      }
     },
     "明白": {
       "definition": "To understand; to realize; clear; plain",
       "pinyin": "míngbaì",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "现在我明白了。",
+        "en": "Now I understand."
+      }
     },
     "咬": {
       "definition": "To bite",
       "pinyin": "yǎo",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "那只狗咬了我。",
+        "en": "That dog bit me."
+      }
     },
     "只": {
       "definition": "Measure word for certain animals, boats, birds, certain containers",
       "pinyin": "zhī",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我家有一只猫。",
+        "en": "I have a cat at home."
+      }
     },
     "真的": {
       "definition": "Genuinely; truly",
       "pinyin": "zhēnde",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "这里真的很漂亮。",
+        "en": "It's really beautiful here."
+      }
     },
     "路": {
       "definition": "Road; path",
       "pinyin": "lù",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "这条路很长。",
+        "en": "This road is long."
+      }
     },
     "字": {
       "definition": "Chinese character",
       "pinyin": "zì",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "这个字怎么读？",
+        "en": "How do you read this character?"
+      }
     },
     "饭": {
       "definition": "Meal; rice cooked meal",
       "pinyin": "fàn",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我们一起吃饭吧。",
+        "en": "Let's eat together."
+      }
     },
     "有时候": {
       "definition": "Sometimes",
       "pinyin": "yoǔshíhou",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我有时候喝咖啡。",
+        "en": "I sometimes drink coffee."
+      }
     },
     "它": {
       "definition": "It (like he and she but it)",
       "pinyin": "tā",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "它是一只小猫。",
+        "en": "It's a kitten."
+      }
     },
     "门口": {
       "definition": "Entrance; doorway",
       "pinyin": "ménkoǔ",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我在学校门口等你。",
+        "en": "I'll wait for you at the school entrance."
+      }
     },
     "奶": {
       "definition": "Milk",
       "pinyin": "nǎi",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我喝了一杯奶。",
+        "en": "I drank a glass of milk."
+      }
     },
     "穿": {
       "definition": "To put on; to wear",
       "pinyin": "chuān",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "她穿红色的衣服。",
+        "en": "She's wearing red clothes."
+      }
     },
     "小朋友": {
       "definition": "Little friend (used from adults to address children friends)",
       "pinyin": "xiǎopéngyou",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "小朋友们在画画。",
+        "en": "The children are drawing."
+      }
     },
     "非常": {
       "definition": "extremely; highly",
       "pinyin": "fēicháng",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我非常喜欢中文。",
+        "en": "I really like Chinese."
+      }
     },
     "汽车": {
       "definition": "car; automobile",
       "pinyin": "qìchē",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "门口有一辆汽车。",
+        "en": "There is a car at the entrance."
+      }
     },
     "不大": {
       "definition": "Not very; not too",
       "pinyin": "búdà",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我的房间不大。",
+        "en": "My room isn't very big."
+      }
     },
     "鸟": {
       "definition": "bird",
       "pinyin": "niǎo",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "树上有一只鸟。",
+        "en": "There is a bird in the tree."
+      }
     },
     "飞": {
       "definition": "to fly",
       "pinyin": "fēi",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "鸟在天上飞。",
+        "en": "The bird is flying in the sky."
+      }
     },
     "动作": {
       "definition": "action; movement",
       "pinyin": "dòngzùo",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "这个动作很简单。",
+        "en": "This movement is simple."
+      }
     },
     "球": {
       "definition": "Ball",
       "pinyin": "qiú",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "孩子们在玩球。",
+        "en": "The children are playing with a ball."
+      }
     },
     "住": {
       "definition": "to live; reside",
       "pinyin": "zhù",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我住在学校附近。",
+        "en": "I live near the school."
+      }
     },
     "哪儿": {
       "definition": "Where",
       "pinyin": "nǎer",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "你想去哪儿？",
+        "en": "Where do you want to go?"
+      }
     },
     "楼上": {
       "definition": "Upstairs",
       "pinyin": "lóushàng",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "她在楼上看书。",
+        "en": "She's reading upstairs."
+      }
     },
     "楼下": {
       "definition": "Down stairs",
       "pinyin": "lóuxià",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我在楼下等你。",
+        "en": "I'll wait for you downstairs."
+      }
     },
     "睡": {
       "definition": "To sleep",
       "pinyin": "shuì",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "孩子已经睡了。",
+        "en": "The child is already asleep."
+      }
     },
     "父母": {
       "definition": "Parents; father and mother",
       "pinyin": "fùmǔ",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我的父母住在北京。",
+        "en": "My parents live in Beijing."
+      }
     },
     "爱人": {
       "definition": "Spouse; husband or wife",
       "pinyin": "aìren",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我的爱人在医院工作。",
+        "en": "My spouse works at a hospital."
+      }
     },
     "跟": {
       "definition": "And; with; Indicating action to or towards the target (before verb, after subject)",
       "pinyin": "gēn",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我跟朋友一起去。",
+        "en": "I'm going with a friend."
+      }
     },
     "心": {
       "definition": "Heart; mind; feeling",
       "pinyin": "xīn",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "她的心很好。",
+        "en": "She has a kind heart."
+      }
     },
     "友好": {
       "definition": "Friendly; amicable",
       "pinyin": "yoǔhǎo",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "这里的人很友好。",
+        "en": "People here are friendly."
+      }
     },
     "中": {
       "definition": "within; among; in",
       "pinyin": "zhōng",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "一年中我最喜欢秋天。",
+        "en": "Of the year, I like autumn best."
+      }
     },
     "在…中": {
       "definition": "within; among; during",
       "pinyin": "zài…zhōng",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "在这些书中，我最喜欢这本。",
+        "en": "Among these books, I like this one best."
+      }
     },
     "特别": {
       "definition": "Special; Unique",
       "pinyin": "tèbié",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "今天是特别的一天。",
+        "en": "Today is a special day."
+      }
     },
     "热情": {
       "definition": "warm-hearted; enthusiastic",
       "pinyin": "rèqíng",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "这里的老师很热情。",
+        "en": "The teachers here are very welcoming."
+      }
     },
     "听到": {
       "definition": "to hear",
       "pinyin": "tīngdào",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我听到了音乐。",
+        "en": "I heard music."
+      }
     },
     "哭": {
       "definition": "to cry",
       "pinyin": "kū",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "小孩儿哭了。",
+        "en": "The child cried."
+      }
     },
     "看到": {
       "definition": "To see, to catch sight of",
       "pinyin": "kàndào",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我看到他了。",
+        "en": "I saw him."
+      }
     },
     "认真": {
       "definition": "Serious; earnest",
       "pinyin": "rènzhēn",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "她学习很认真。",
+        "en": "She studies diligently."
+      }
     },
     "地": {
       "definition": "Added to a verb to make it -ly",
       "pinyin": "de",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "他认真地学习。",
+        "en": "He studies diligently."
+      }
     },
     "安静": {
       "definition": "Quiet; silent",
       "pinyin": "ānjìng",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "图书馆很安静。",
+        "en": "The library is quiet."
+      }
     },
     "再": {
       "definition": "Once more; again",
       "pinyin": "zaì",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "请再说一次。",
+        "en": "Please say it again."
+      }
     },
     "介绍": {
       "definition": "To introduce; to present; to explain",
       "pinyin": "jièshào",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我来介绍我的朋友。",
+        "en": "Let me introduce my friend."
+      }
     },
     "情况": {
       "definition": "Situation; condition; circumstance",
       "pinyin": "qíngkuàng",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "现在情况怎么样？",
+        "en": "How are things now?"
+      }
     },
     "没关系": {
       "definition": "Never mind; it’s okay; it doesn’t matter",
       "pinyin": "meíguānxi",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "没关系，下次再来。",
+        "en": "It's okay; come again next time."
+      }
     },
     "道歉": {
       "definition": "To apologize",
       "pinyin": "daòqiàn",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "他向老师道歉。",
+        "en": "He apologized to the teacher."
+      }
     },
     "开玩笑": {
       "definition": "To crack a joke; to joke",
       "pinyin": "kāiwánxiào",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我在开玩笑。",
+        "en": "I'm joking."
+      }
     },
     "请假": {
       "definition": "To ask for time off; to ask for leave",
       "pinyin": "qǐngjià",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我生病了，想请假。",
+        "en": "I'm sick and want to ask for leave."
+      }
     },
     "对不起": {
       "definition": "Sorry; excuse me",
       "pinyin": "duìbuqǐ",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "对不起，我来晚了。",
+        "en": "Sorry, I'm late."
+      }
     },
     "错": {
       "definition": "Wrong; Mistaken",
       "pinyin": "cuò",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "这个字写错了。",
+        "en": "This character was written incorrectly."
+      }
     },
     "票": {
       "definition": "Ticket",
       "pinyin": "piào",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "你买票了吗？",
+        "en": "Have you bought a ticket?"
+      }
     },
     "是不是": {
       "definition": "Fixed term for speculating or confirming something. Is it or is it not",
       "pinyin": "shìbushì",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "你是不是很累？",
+        "en": "Are you tired?"
+      }
     },
     "忘": {
       "definition": "Forget",
       "pinyin": "wàng",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "别忘了你的书包。",
+        "en": "Don't forget your schoolbag."
+      }
     },
     "别人": {
       "definition": "Other people",
       "pinyin": "biérén",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我们应该帮助别人。",
+        "en": "We should help others."
+      }
     },
     "原谅": {
       "definition": "To forgive; to pardon",
       "pinyin": "yuánliàng",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "请原谅我。",
+        "en": "Please forgive me."
+      }
     },
     "上次": {
       "definition": "Last time",
       "pinyin": "shàngcì",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "上次我们在这里见面。",
+        "en": "Last time we met here."
+      }
     },
     "奶奶": {
       "definition": "grandmother",
       "pinyin": "năinai",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "奶奶喜欢喝茶。",
+        "en": "Grandma likes drinking tea."
+      }
     },
     "爷爷": {
       "definition": "Grandfather",
       "pinyin": "yéye",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "爷爷在公园散步。",
+        "en": "Grandpa is taking a walk in the park."
+      }
     },
     "过": {
       "definition": "To celebrate; to spend time; to pass time",
       "pinyin": "guò",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我们一起过生日。",
+        "en": "We celebrate birthdays together."
+      }
     },
     "广州": {
       "definition": "Guangzhou city",
       "pinyin": "guǎngzhōu",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我朋友住在广州。",
+        "en": "My friend lives in Guangzhou."
+      }
     },
     "天": {
       "definition": "a day",
       "pinyin": "tiān",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我在这里住了三天。",
+        "en": "I stayed here for three days."
+      }
     },
     "国家": {
       "definition": "Country; state; nation",
       "pinyin": "guójiā",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "你来自哪个国家？",
+        "en": "Which country are you from?"
+      }
     },
     "深圳": {
       "definition": "Shenzen",
       "pinyin": "shēnzhèn",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "她在深圳上班。",
+        "en": "She works in Shenzhen."
+      }
     },
     "小学": {
       "definition": "Elementary school",
       "pinyin": "xiǎoxué",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "妹妹在上小学。",
+        "en": "My younger sister is in elementary school."
+      }
     },
     "大学": {
       "definition": "College",
       "pinyin": "dàxué",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "哥哥在大学学汉语。",
+        "en": "My older brother studies Chinese at university."
+      }
     },
     "中学": {
       "definition": "Middle school",
       "pinyin": "zhōngxué",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我弟弟在上中学。",
+        "en": "My younger brother is in secondary school."
+      }
     },
     "地铁": {
       "definition": "subway; metro (The earth : Iron) Iron = (Gold : Neglect)",
       "pinyin": "dìtiě",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我坐地铁上班。",
+        "en": "I take the subway to work."
+      }
     },
     "公交车": {
       "definition": "Bus",
       "pinyin": "gōngjiāochē",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我们坐公交车去学校。",
+        "en": "We take the bus to school."
+      }
     },
     "火车": {
       "definition": "train",
       "pinyin": "hǔochē",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "火车几点到？",
+        "en": "What time does the train arrive?"
+      }
     },
     "出租车": {
       "definition": "Taxi",
       "pinyin": "chūzūchē",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我们坐出租车回家。",
+        "en": "We take a taxi home."
+      }
     },
     "怎么": {
       "definition": "Used to ask about the condition; manner; or reason for something (how; what; why); How?; How to do something?",
       "pinyin": "zěnme",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "这个字怎么写？",
+        "en": "How do you write this character?"
+      }
     },
     "骑": {
       "definition": "to ride (an animal or bicycle); To ride",
       "pinyin": "qí",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我骑自行车上班。",
+        "en": "I ride a bicycle to work."
+      }
     },
     "自行车": {
       "definition": "Bicycle",
       "pinyin": "zìxíngchē",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我的自行车是红色的。",
+        "en": "My bicycle is red."
+      }
     },
     "教学楼": {
       "definition": "Classroom building",
       "pinyin": "jiàoxuélóu",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "教学楼在图书馆旁边。",
+        "en": "The classroom building is next to the library."
+      }
     },
     "食堂": {
       "definition": "Cafeteria; dining hall",
       "pinyin": "shítáng",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我们在食堂吃午饭。",
+        "en": "We eat lunch in the cafeteria."
+      }
     },
     "怎么走": {
       "definition": "How to get to",
       "pinyin": "zěnmezoǔ",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "请问，去图书馆怎么走？",
+        "en": "Excuse me, how do I get to the library?"
+      }
     },
     "图书馆": {
       "definition": "Library",
       "pinyin": "túshūguǎn",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我在图书馆看书。",
+        "en": "I read in the library."
+      }
     },
     "宿舍": {
       "definition": "Dormitory; dorm",
       "pinyin": "sùshè",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我的宿舍离学校很近。",
+        "en": "My dorm is close to the school."
+      }
     },
     "教室": {
       "definition": "classroom",
       "pinyin": "jiàoshì",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "老师在教室里。",
+        "en": "The teacher is in the classroom."
+      }
     },
     "离": {
       "definition": "Place between two objects A and B before adverb to describe how far or close they are",
       "pinyin": "lí",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "银行离学校很近。",
+        "en": "The bank is close to the school."
+      }
     },
     "间": {
       "definition": "Measure word for rooms",
       "pinyin": "jiān",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "这里有两间卧室。",
+        "en": "There are two bedrooms here."
+      }
     },
     "近": {
       "definition": "close; near",
       "pinyin": "jìn",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我家离公园很近。",
+        "en": "My home is close to the park."
+      }
     },
     "往": {
       "definition": "In the direction of; toward",
       "pinyin": "wǎng",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "往左走。",
+        "en": "Walk to the left."
+      }
     },
     "拐": {
       "definition": "To turn",
       "pinyin": "guǎi",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "在路口向右拐。",
+        "en": "Turn right at the intersection."
+      }
     },
     "右": {
       "definition": "right",
       "pinyin": "yoù",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "请向右看。",
+        "en": "Please look to the right."
+      }
     },
     "然后": {
       "definition": "and then",
       "pinyin": "ránhoù",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我先吃饭，然后去上班。",
+        "en": "I eat first, then go to work."
+      }
     },
     "左": {
       "definition": "left",
       "pinyin": "zuò",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "书店在左边。",
+        "en": "The bookstore is on the left."
+      }
     },
     "退": {
       "definition": "to turn back; withdraw",
       "pinyin": "tuì",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "请往后退一步。",
+        "en": "Please take one step back."
+      }
     },
     "蛋": {
       "definition": "Egg",
       "pinyin": "dàn",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我早上吃了两个蛋。",
+        "en": "I ate two eggs this morning."
+      }
     },
     "辣椒": {
       "definition": "Pepper",
       "pinyin": "làjiāo",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "这个菜有很多辣椒。",
+        "en": "This dish has lots of chili peppers."
+      }
     },
     "蒜": {
       "definition": "Garlic",
       "pinyin": "suàn",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "做这个菜要用蒜。",
+        "en": "You need garlic to make this dish."
+      }
     },
     "洋葱": {
       "definition": "Onions",
       "pinyin": "yángcōng",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我买了两个洋葱。",
+        "en": "I bought two onions."
+      }
     },
     "够": {
       "definition": "To be enough",
       "pinyin": "goù",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "这些水够吗？",
+        "en": "Is this water enough?"
+      }
     },
     "应该": {
       "definition": "Should; ought to",
       "pinyin": "yīnggāi",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "你应该多喝水。",
+        "en": "You should drink more water."
+      }
     },
     "倒": {
       "definition": "To pour; to tip; to dump",
       "pinyin": "dào",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "请给我倒一杯水。",
+        "en": "Please pour me a glass of water."
+      }
     },
     "盐": {
       "definition": "Salt",
       "pinyin": "yán",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "汤里不要放太多盐。",
+        "en": "Don't put too much salt in the soup."
+      }
     },
     "油": {
       "definition": "oil",
       "pinyin": "yoú",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "锅里放一点儿油。",
+        "en": "Put a little oil in the pan."
+      }
     },
     "糖": {
       "definition": "sugary sweets",
       "pinyin": "táng",
-      "usage": "From your Anki export. The listed senses below preserve your studied meanings."
+      "usage": "From your Anki export. The listed senses below preserve your studied meanings.",
+      "example": {
+        "zh": "我的咖啡不加糖。",
+        "en": "I don't add sugar to my coffee."
+      }
     },
     "银行": {
       "definition": "Bank",
@@ -5828,6 +6772,86 @@ window.CHINESE_EXPLANATIONS = {
         "en": "I eat at twelve."
       },
       "usage": "Supplemental entry, not a standalone card in the supplied decks."
+    },
+    "盏": {
+      "definition": "classifier for lamps",
+      "pinyin": "zhǎn",
+      "example": {
+        "zh": "一盏灯",
+        "en": "a lamp"
+      }
+    },
+    "首": {
+      "definition": "classifier for songs and poems",
+      "pinyin": "shǒu",
+      "example": {
+        "zh": "一首歌",
+        "en": "a song"
+      }
+    },
+    "收到": {
+      "definition": "to receive",
+      "pinyin": "shōudào",
+      "example": {
+        "zh": "我收到了你的书。",
+        "en": "I received your book."
+      }
+    },
+    "遛狗": {
+      "definition": "walk the dog",
+      "pinyin": "liù gǒu",
+      "example": {
+        "zh": "他在公园遛狗。",
+        "en": "He's walking the dog in the park."
+      }
+    },
+    "待": {
+      "definition": "stay",
+      "pinyin": "dāi",
+      "example": {
+        "zh": "我想待在家里。",
+        "en": "I want to stay home."
+      }
+    },
+    "希望": {
+      "definition": "hope",
+      "pinyin": "xīwàng",
+      "example": {
+        "zh": "我希望明天不下雨。",
+        "en": "I hope it doesn't rain tomorrow."
+      }
+    },
+    "久": {
+      "definition": "long duration",
+      "pinyin": "jiǔ",
+      "example": {
+        "zh": "我们等了很久。",
+        "en": "We waited a long time."
+      }
+    },
+    "迟到": {
+      "definition": "be late",
+      "pinyin": "chídào",
+      "example": {
+        "zh": "我上课迟到了。",
+        "en": "I was late for class."
+      }
+    },
+    "这样": {
+      "definition": "this way; like this",
+      "pinyin": "zhèyàng",
+      "example": {
+        "zh": "这样更好。",
+        "en": "It's better this way."
+      }
+    },
+    "时间不早了": {
+      "definition": "it's getting late",
+      "pinyin": "shíjiān bù zǎo le",
+      "example": {
+        "zh": "时间不早了，我们回家吧。",
+        "en": "It's getting late; let's go home."
+      }
     }
   },
   "structures": [
