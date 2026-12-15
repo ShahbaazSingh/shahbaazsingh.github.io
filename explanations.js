@@ -6852,6 +6852,22 @@ window.CHINESE_EXPLANATIONS = {
         "zh": "时间不早了，我们回家吧。",
         "en": "It's getting late; let's go home."
       }
+    },
+    "里面": {
+      "definition": "inside",
+      "pinyin": "lǐmiàn",
+      "example": {
+        "zh": "书在包里面。",
+        "en": "The book is inside the bag."
+      }
+    },
+    "面": {
+      "definition": "side; surface",
+      "pinyin": "miàn",
+      "example": {
+        "zh": "学校的对面有银行。",
+        "en": "There is a bank across from the school."
+      }
     }
   },
   "structures": [

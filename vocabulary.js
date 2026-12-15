@@ -13218,6 +13218,18 @@ window.CHINESE_VOCABULARY = {
       "pinyin": "shíjiān bù zǎo le",
       "meaning": "it's getting late",
       "inDeck": false
+    },
+    {
+      "word": "里面",
+      "pinyin": "lǐmiàn",
+      "meaning": "inside",
+      "inDeck": false
+    },
+    {
+      "word": "面",
+      "pinyin": "miàn",
+      "meaning": "side; surface",
+      "inDeck": false
     }
   ]
 };
