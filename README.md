@@ -1,5 +1,3 @@
-# Chinese Reader — Vocabulary-Constrained Stories
+# Chinese Reader
 
-Open `index.html`. Choose among five stories. No inline pinyin; tap a word to see pronunciation, meaning, a **separate** dictionary example, and grammar help.
-
-Part of the HSK 3.0 (HSK 1) standard of vocabulary, constantly updated with new grammar
+Open index.html or use GitHub Pages. Ten stories, optional paragraph translations, tappable vocabulary, independent dictionary examples, and Mandarin audio. Amber dotted words are supplemental. The vocabulary database contains 728 exported cards consolidated into 707 entries from Elementary 1–2 and Classic HelloChinese. Original senses and source labels are retained; selected transcription errors are normalized. Every studied entry has an example. All story passages were checked for dictionary token coverage. Browser speech depends on installed voices. Visual and real-browser interaction testing were not performed.

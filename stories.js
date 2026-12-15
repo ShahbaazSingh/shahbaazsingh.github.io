@@ -36,7 +36,7 @@ window.CHINESE_STORIES = [
         "english": "Chapter Two",
         "paragraphs": [
           {
-            "zh": "明天早上，天气很好。我和室友一起出门。我们去咖啡厅喝茶，上午十点去公园。",
+            "zh": "第二天早上，天气很好。我和室友一起出门。我们去咖啡厅喝茶，上午十点去公园。",
             "en": "The following morning the weather is good. We leave together, have tea at a café, and go to the park at ten."
           },
           {
@@ -62,20 +62,20 @@ window.CHINESE_STORIES = [
         "english": "Chapter Three",
         "paragraphs": [
           {
-            "zh": "晚上回家的时候，我打开旧书。书里边有很多中文，还有一张纸。纸上有学校的名字，也有一个人的名字。我不认识这个人。",
-            "en": "That evening, I opened the old book again. It contained lots of Chinese writing and a phone number. I did not recognize the name, but I recognized the word school after the phone number."
+            "zh": "那天晚上，我打开旧书。书里有很多中文，还有一张纸。纸上有学校的名字，也有一个人的名字。我不认识这个人。",
+            "en": "That evening I open the old book. It contains lots of Chinese writing and a piece of paper. On the paper are the school's name and a person's name. I don't know that person."
           },
           {
             "zh": "室友在沙发上看电视。我给她看那张纸。她说：“这是我们学校的名字。明天你能去学校问老师。”我说：“好，明天我们一起去。”",
-            "en": "My roommate was watching television on the sofa. I showed her the number. She said, “Isn’t this our school’s phone number? You could ask a teacher tomorrow.” I agreed that we should go together."
+            "en": "My roommate is watching TV on the sofa. I show her the paper. She says, ‘This is our school's name. Tomorrow you can go to school and ask a teacher.’ I say, ‘Okay, let's go together tomorrow.’"
           },
           {
-            "zh": "明天上午，我们到学校。今天有很多学生在上课，也有一些老师在学校。我的中文老师在看课本。她看到我们，问：“你们今天不上课，来学校干什么？”",
-            "en": "The next morning, we arrived at school. Many students were in class and some teachers were in their offices. My Chinese teacher was reading a textbook. She saw us and asked why we had come on a day without classes."
+            "zh": "第二天上午，我们到学校。今天有很多学生在上课，也有一些老师在学校。我的中文老师在看课本。她看到我们，问：“你们今天不上课，来学校干什么？”",
+            "en": "The next morning we arrive at school. Many students are in class, and some teachers are at school. My Chinese teacher is reading a textbook. She sees us and asks, ‘You don't have class today; why have you come to school?’"
           },
           {
-            "zh": "我拿旧书，给老师看那个名字。老师看一下儿，说：“我知道这个名字。这个人也是这里的老师。她现在不在美国，在中国。”",
-            "en": "I took out the old book and showed the teacher the name. She studied it for a long time and said she knew it. The person used to teach there, but was now in China."
+            "zh": "我拿旧书，给老师看那个名字。老师看了看，说：“我知道这个名字。这个人也是这里的老师。她现在不在美国，在中国。”",
+            "en": "I take the old book and show the teacher the name. She takes a look and says, ‘I know this name. This person is also a teacher here. She's now in China, not the United States.’"
           },
           {
             "zh": "室友问：“她的书在我们的新房间里边吗？”老师回答：“那个房子是她的家。她很喜欢读书，也经常给学生送书。她也有一个女儿，也在这个学校学中文。”",
@@ -83,11 +83,11 @@ window.CHINESE_STORIES = [
           },
           {
             "zh": "我问：“她的女儿叫什么名字？”老师说：“我记得她的名字。她也是大学生，也喜欢音乐和电影。她在我们学校上学。”",
-            "en": "I asked the daughter’s name. The teacher remembered: Anna. She was now a university student who liked music and movies. We might know her."
+            "en": "I ask the daughter's name. The teacher says, ‘I remember her name. She's also a university student and likes music and movies. She studies at our school.’"
           },
           {
             "zh": "室友说：“我认识她！她是我的同学。我们经常一起上课，也一起去咖啡厅喝茶。”我说：“星期天你没有告诉我！”她回答：“星期天我不知道是她！”",
-            "en": "My roommate laughed: she knew Anna, her classmate. They often attended class and visited a café together. I asked why she had not told me yesterday; she replied that she had not known."
+            "en": "My roommate says, ‘I know her! She's my classmate. We often go to class together and go to cafés for tea.’ I say, ‘You didn't tell me on Sunday!’ She replies, ‘I didn't know it was her on Sunday!’"
           }
         ]
       },
@@ -96,12 +96,12 @@ window.CHINESE_STORIES = [
         "english": "Chapter Four",
         "paragraphs": [
           {
-            "zh": "下午，我们给那个同学用手机说。她说：“你们有那书吗？我妈妈要我给新邻居送礼物。但是我今天有很多事，不能去你们家，请朋友帮忙。”",
-            "en": "That afternoon we called Anna. She asked whether we had received the book. Her mother had wanted her to give the new neighbors a gift, but she had been busy, so she asked a friend to help."
+            "zh": "下午，我们给那个同学打电话。她说：“你们收到那本书了吗？我妈妈要我给新邻居送礼物。但是我今天有很多事，不能去你们家，请朋友帮忙。”",
+            "en": "That afternoon we call the classmate. She asks, ‘Did you receive that book? My mother asked me to give the new neighbors a gift. But I have lots to do today and can't come to your home, so I asked a friend to help.’"
           },
           {
-            "zh": "我说：“星期天在公园的女人，也是你的朋友吗？”她说：“对！她是我的好朋友。她喜欢在公园读书，也喜欢认识新朋友。你们喜欢那书吗？”",
-            "en": "I asked if the woman at the park was also her friend. Anna said yes. Her friend liked reading in the park and meeting people. She asked whether we liked the book."
+            "zh": "我说：“星期天在公园的女人，也是你的朋友吗？”她说：“对！她是我的好朋友。她喜欢在公园读书，也喜欢认识新朋友。你们喜欢那本书吗？”",
+            "en": "I ask, ‘Was the woman in the park on Sunday also your friend?’ She says, ‘Yes! She's my good friend. She likes reading in the park and meeting new friends. Do you like that book?’"
           },
           {
             "zh": "我回答：“很喜欢！但是我们不知道书里边的一些中文。你能帮我们吗？”同学说：“能。这个周末来我家吧。我妈妈也想和你们见面。”",
@@ -109,11 +109,11 @@ window.CHINESE_STORIES = [
           },
           {
             "zh": "星期六下午，我和室友拿蛋糕和水果去同学家。她家在商场西边，在学校旁边。她妈妈打开门，说：“你们好！请进来坐吧。”",
-            "en": "On Saturday afternoon my roommate and I took cake and fruit to Anna’s home, west of the mall and near school. Her mother opened the door and welcomed us inside."
+            "en": "On Saturday afternoon my roommate and I take cake and fruit to our classmate's home. Her home is west of the mall, next to the school. Her mother opens the door and says, ‘Hello! Please come in and sit down.’"
           },
           {
             "zh": "我们在桌子旁边坐下，喝茶、吃蛋糕。同学的妈妈给我们看很多旧书。她说：“学中文很难，但是多读书、多听音乐，也会喜欢学中文。”",
-            "en": "We sat by the table, drinking tea and eating cake. Anna’s mother showed us many old books. She said learning Chinese was hard, but reading more and listening to music made it enjoyable."
+            "en": "We sit by the table, drink tea and eat cake. Our classmate's mother shows us many old books. She says, ‘Learning Chinese is difficult, but reading more books and listening to more music can also help you enjoy learning Chinese.’"
           },
           {
             "zh": "我告诉她：“我不喜欢旧书，现在很喜欢。你的书很好，也有很多新朋友。”她说：“我也很喜欢交朋友。有问题，来问我。”",
@@ -124,7 +124,7 @@ window.CHINESE_STORIES = [
             "en": "On the way home my roommate asked how I liked the new house. I said the room was small, but I loved having books, friends, and a place to study Chinese. She suggested another bookstore trip tomorrow."
           },
           {
-            "zh": "晚上，我的书在床旁边，关窗户和门。今天很晚，我想睡觉。明天早上，我也要起床读书。",
+            "zh": "晚上，我把书放在床旁边，关上窗户和门。时间不早了，我想睡觉。明天早上，我也要起床读书。",
             "en": "That night I put my new books beside the bed and closed the window and door. It was late, and I wanted to sleep. Tomorrow morning I would get up and read again."
           }
         ]
@@ -151,7 +151,7 @@ window.CHINESE_STORIES = [
           },
           {
             "zh": "一个先生问：“你们有饺子、包子还是面条儿？”哥哥回答：“都有。您要几个包子？”",
-            "en": "A customer asks whether they serve dumplings, steamed buns or noodles. They have all three."
+            "en": "A customer asks, ‘Do you have dumplings, steamed buns, or noodles?’ My older brother replies, ‘We have all of them. How many buns would you like?’"
           },
           {
             "zh": "先生说：“我要五个包子、两碗汤和豆腐。还有，一杯茶。”弟弟去拿茶。",
@@ -278,7 +278,7 @@ window.CHINESE_STORIES = [
             "en": "This Sunday our school is holding a concert. My classmate and I both want to attend. I like singing; she likes listening."
           },
           {
-            "zh": "早上我去学校，老师在教学生唱中文歌。我问：“这个歌难吗？”老师说：“不难，很简单。”",
+            "zh": "早上我去学校，老师在教学生唱中文歌。我问：“这首歌难吗？”老师说：“不难，很简单。”",
             "en": "I arrive at school in the morning. The teacher is teaching students a Chinese song and says it is simple."
           },
           {
@@ -316,7 +316,7 @@ window.CHINESE_STORIES = [
             "en": "Now it is my turn. I sing with the teacher as my classmate listens from the front. We both sing well."
           },
           {
-            "zh": "音乐会后边还有聚会。我们喝果汁、吃蛋糕、交朋友。我告诉老师：“明年我想来！”",
+            "zh": "音乐会后还有聚会。我们喝果汁、吃蛋糕、交朋友。我告诉老师：“明年我想来！”",
             "en": "After the concert there is a party. We have juice and cake and make friends. I tell the teacher I want to come again next year."
           }
         ]
@@ -326,7 +326,7 @@ window.CHINESE_STORIES = [
         "english": "Chapter Three",
         "paragraphs": [
           {
-            "zh": "音乐会下课，老师请我和几个同学一起参加学校的聚会。我们在学校里边坐下，桌子上有果汁、饼干、香蕉和蛋糕。大家吃东西，说今天的音乐。",
+            "zh": "音乐会结束后，老师请我和几个同学一起参加学校的聚会。我们在学校里边坐下，桌子上有果汁、饼干、香蕉和蛋糕。大家吃东西，说今天的音乐。",
             "en": "After the concert the teacher invited several classmates and me to a school gathering. We sat in a classroom with juice, biscuits, bananas, and cake and talked about the music."
           },
           {
@@ -338,15 +338,15 @@ window.CHINESE_STORIES = [
             "en": "We sang twice. The first time it seemed difficult, and the second a little easier. The teacher said we had sung well: learning a language was like singing, requiring frequent listening and speaking."
           },
           {
-            "zh": "下午，我和同学去书店。她想买中文书，我想买一些新课本。书店里边有很多书，也有中文报纸。我们在里边看很多时间。",
+            "zh": "下午，我和同学去书店。她想买中文书，我想买一些新课本。书店里边有很多书，也有中文报纸。我们在里面看了很久。",
             "en": "That afternoon my classmate and I went to a bookstore. She wanted a Chinese book and I wanted new textbooks. There were many books and Chinese newspapers, and we browsed for a long time."
           },
           {
-            "zh": "我拿书，看到里边有一个歌，但是有很多我不认识的中文。我问同学：“你能读这些中文吗？”她说：“一些我认识，一些我也不知道。我们去问老师吧。”",
+            "zh": "我拿书，看到里面有一首歌，但是有很多我不认识的中文。我问同学：“你能读这些中文吗？”她说：“一些我认识，一些我也不知道。我们去问老师吧。”",
             "en": "I opened a book and found a song containing many characters I did not recognize. I asked my classmate if she could read them. She knew some but not others and suggested asking the teacher."
           },
           {
-            "zh": "明天上午，我们拿书回到学校。老师在教小学生说中文。我们等老师下课，给老师看那书。老师说：“这是很有名的歌，很多人都知道。”",
+            "zh": "明天上午，我们拿书回到学校。老师在教小学生说中文。我们等老师下课，给老师看那本书。老师说：“这是很有名的歌，很多人都知道。”",
             "en": "The next morning we took the book to school. Our teacher was teaching Chinese to elementary students. After class, she recognized it as a famous song many people knew."
           },
           {
@@ -372,7 +372,7 @@ window.CHINESE_STORIES = [
             "en": "Many children and their parents were in front of the school. A little girl asked what we would sing. I said Chinese songs and invited her to join us. She loved music."
           },
           {
-            "zh": "活动在学校。老师唱一个歌，我和同学唱别的歌。孩子们也和我们一起唱。有几个孩子不认识中文，但是他们很喜欢听，也想学。",
+            "zh": "活动在学校。老师唱一首歌，我和同学唱别的歌。孩子们也和我们一起唱。有几个孩子不认识中文，但是他们很喜欢听，也想学。",
             "en": "The event began. The teacher sang the first song, and my classmate and I sang the second. The children joined us. Some did not know Chinese but enjoyed listening and wanted to learn."
           },
           {
@@ -384,7 +384,7 @@ window.CHINESE_STORIES = [
             "en": "In the afternoon the teacher gave every child a Chinese book. My classmate and I helped hand out the gifts. One child thanked us and said he wanted to start reading tomorrow."
           },
           {
-            "zh": "活动下课的时候，我问老师：“我也能来帮忙吗？”老师回答：“好。你现在会唱歌，也会教一点儿中文。”",
+            "zh": "活动结束的时候，我问老师：“我也能来帮忙吗？”老师回答：“好。你现在会唱歌，也会教一点儿中文。”",
             "en": "At the end I asked the teacher if I could help again. Of course, she said: I could sing now and could teach a little Chinese too."
           },
           {
@@ -422,7 +422,7 @@ window.CHINESE_STORIES = [
             "en": "I open the window to look at the snow. The wind is strong, so I close it, take my bag, open the door and step outside slowly."
           },
           {
-            "zh": "马路上有很多车。车很快，我走很慢。到第一个路口，我等一个朋友。",
+            "zh": "马路上有很多车。车开得很快，我走得很慢。到第一个路口，我等一个朋友。",
             "en": "There are many cars on the road. They move quickly while I walk slowly. I wait for a friend at the first intersection."
           }
         ]
@@ -432,7 +432,7 @@ window.CHINESE_STORIES = [
         "english": "Chapter Two",
         "paragraphs": [
           {
-            "zh": "朋友在商店里边。朋友出来，说：“你很晚？”我说：“今天下雪，走很慢！”",
+            "zh": "朋友在商店里边。朋友出来，说：“你怎么来晚了？”我说：“今天下雪，我走得很慢！”",
             "en": "My friend comes out of a shop and asks why I am late. I explain that snow has slowed me down."
           },
           {
@@ -458,7 +458,7 @@ window.CHINESE_STORIES = [
         "english": "Chapter Three",
         "paragraphs": [
           {
-            "zh": "晚上回家的时候，我的朋友说：“明天也下雪吗？”我拿手机，看看天气。明天上午也下雪，但是下午可以是晴天。朋友说：“那我们明天下午出去走走吧。”",
+            "zh": "晚上回家的时候，我的朋友说：“明天也下雪吗？”我拿手机，看看天气。明天上午也下雪，但是下午可能是晴天。朋友说：“那我们明天下午出去走走吧。”",
             "en": "On the way home, my friend asked if it would snow tomorrow. My phone showed more snow in the morning but possibly sun in the afternoon. We agreed to go for a walk."
           },
           {
@@ -466,7 +466,7 @@ window.CHINESE_STORIES = [
             "en": "The next morning I opened the window to find snow and strong wind. I closed it, returned to bed for a while, then got up for hot tea and porridge."
           },
           {
-            "zh": "上午十点，朋友给我用手机说：“现在天气怎么样？你想出去吗？”我说：“还是阴天，也在下雪。我们下午见面吧。”朋友说：“好，我在家看书，等你。”",
+            "zh": "上午十点，朋友给我打电话说：“现在天气怎么样？你想出去吗？”我说：“还是阴天，也在下雪。我们下午见面吧。”朋友说：“好，我在家看书，等你。”",
             "en": "At ten my friend called to ask about the weather and going out. I said it was still cloudy and snowing, so we should meet in the afternoon. My friend would wait at home reading."
           },
           {
@@ -482,7 +482,7 @@ window.CHINESE_STORIES = [
             "en": "My friend arrived quickly and asked whether we should visit the park or café first. I chose the park so we could walk slowly and look at the snow."
           },
           {
-            "zh": "公园里边有很多孩子。孩子们和爸爸妈妈一起玩儿雪，也有一些人拿狗出去走。我们在公园里边走，看到一个老师和三个学生。",
+            "zh": "公园里边有很多孩子。孩子们和爸爸妈妈一起玩儿雪，也有一些人在遛狗。我们在公园里边走，看到一个老师和三个学生。",
             "en": "There were many children in the park playing in the snow with their parents, and people walking dogs. We saw a teacher with three students."
           }
         ]
@@ -496,7 +496,7 @@ window.CHINESE_STORIES = [
             "en": "The teacher asked whether we were exercising too. She had brought students to observe the snow: yesterday they studied indoors; today in the park. I said it sounded fun."
           },
           {
-            "zh": "一个学生问：“明天也下雪吗？”老师说：“我不知道。我们能回学校看天气。”我给他们看手机，告诉他们明天可以是晴天。学生们都很喜欢晴天。",
+            "zh": "一个学生问：“明天也下雪吗？”老师说：“我不知道。我们能回学校看天气。”我给他们看手机，告诉他们明天可能是晴天。学生们都很喜欢晴天。",
             "en": "A student asked whether it would snow tomorrow. The teacher did not know, so I showed them the phone forecast and said it might be sunny. The students were pleased."
           },
           {
@@ -504,7 +504,7 @@ window.CHINESE_STORIES = [
             "en": "At four we felt chilly and wanted tea indoors. We walked slowly to a café east of the park. A waiter opened the door and invited us in."
           },
           {
-            "zh": "朋友要一杯热咖啡，我要一杯茶和一块蛋糕。我们在窗户旁边坐下，看着外边的雪。朋友说：“今天没有经常在家，真好。”",
+            "zh": "朋友要一杯热咖啡，我要一杯茶和一块蛋糕。我们在窗户旁边坐下，看着外边的雪。朋友说：“今天没有一直待在家里，真好。”",
             "en": "My friend ordered hot coffee while I had tea and cake. We sat by the window watching the snow. She was glad we had not stayed at home all day."
           },
           {
@@ -516,7 +516,7 @@ window.CHINESE_STORIES = [
             "en": "At seven we returned to the station. My friend wanted a taxi; I wanted to walk home. She thought it too late and cold, so we agreed to take a taxi."
           },
           {
-            "zh": "车很快到。我打开车门，坐在朋友旁边。路口的车很多，我们走慢。朋友说：“好，今天我们有时间。”",
+            "zh": "车很快到。我打开车门，坐在朋友旁边。路口的车很多，车开得很慢。朋友说：“好，今天我们有时间。”",
             "en": "The taxi arrived quickly. I opened its door and sat next to my friend. Traffic at the intersection was heavy, so we moved slowly. My friend said we had time."
           },
           {
@@ -546,11 +546,11 @@ window.CHINESE_STORIES = [
             "en": "Saturday morning is sunny. I open the window; it is windy but not cold. I take my bag, close the door and wait outside for my friend."
           },
           {
-            "zh": "朋友很晚来。我有一点儿生气，问：“你很晚？”她说：“我在家看天气。”",
+            "zh": "朋友很晚来。我有一点儿生气，问：“你怎么来晚了？”她说：“我在家看天气。”",
             "en": "My friend arrives very late. Slightly annoyed, I ask why. She says she was checking the weather at home."
           },
           {
-            "zh": "我们打车去海边。车在马路上走很慢。朋友说：“今天有很多车，我们到海边的时候会很晚。”",
+            "zh": "我们打车去海边。车在马路上开得很慢。朋友说：“今天有很多车，我们到海边的时候会很晚。”",
             "en": "We take a taxi toward the sea, but traffic is slow. My friend says we may arrive late."
           },
           {
@@ -594,7 +594,7 @@ window.CHINESE_STORIES = [
             "en": "Back at school, my classmate and I wanted to know where tomorrow’s activity would be. The teacher gave us a note with the place and time: nine in the morning, in front of the restaurant by the sea."
           },
           {
-            "zh": "晚上，我给妈妈用手机说，告诉她今天去海边。妈妈问：“海边的天气怎么样？冷吗？下雨吗？”我说：“上午是晴天，下午是阴天，也下一点儿雨。”",
+            "zh": "晚上，我给妈妈打电话，告诉她今天去海边。妈妈问：“海边的天气怎么样？冷吗？下雨吗？”我说：“上午是晴天，下午是阴天，也下一点儿雨。”",
             "en": "That evening I called my mother about the seaside trip. She asked about the weather and whether it was cold or rainy. I said it had been sunny in the morning, cloudy later, and lightly rainy."
           },
           {
@@ -602,19 +602,19 @@ window.CHINESE_STORIES = [
             "en": "My mother asked whether I was going again. She told me to wear more clothes if it was cold and remember water and food when traveling. I thanked her."
           },
           {
-            "zh": "明天早上，我很早起床。外边没下雨吗，也没有下雪，但是风很大。我打开窗户，看看天气，也关窗户。我拿好包，准备出门。",
+            "zh": "明天早上，我很早起床。外边没有下雨，也没有下雪，但是风很大。我打开窗户，看看天气，也关窗户。我拿好包，准备出门。",
             "en": "The next morning I rose early. There was no rain or snow, though the wind was strong. I opened the window to check, closed it, and got my bag ready."
           },
           {
-            "zh": "朋友在我家楼下等我。她说：“今天我们不要打车，一起去车站坐车吧。这便宜。”我说：“好！但是我们要早点走。”",
+            "zh": "朋友在我家楼下等我。她说：“今天我们不要打车，一起去车站坐车吧。这样更便宜。”我说：“好！但是我们要早点走。”",
             "en": "My friend waited downstairs and suggested taking public transport instead of a taxi because it was cheaper. I agreed, though we needed to leave early."
           },
           {
-            "zh": "我们走到第一个路口，走到右边。车站在超市对面。那里有很多人，有大学生、中学生，也有一些工人。大家都在等车。",
+            "zh": "我们走到第一个路口，向右拐。车站在超市对面。那里有很多人，有大学生、中学生，也有一些工人。大家都在等车。",
             "en": "We walked to the first intersection and turned right. The station was opposite the supermarket. University students, middle school students, and workers were all waiting."
           },
           {
-            "zh": "车来，我们上车，坐在后边。朋友拿手机，看看时间，说：“现在八点十分。去海边要多少时间？”我说：“我不知道，我们不要很晚。”",
+            "zh": "车来，我们上车，坐在后边。朋友拿手机，看看时间，说：“现在八点十分。去海边要多少时间？”我说：“我不知道，希望我们不会迟到。”",
             "en": "When the bus came we got on and sat in the back. My friend checked the time: 8:10. How long until the seaside? I did not know and hoped we would not be late."
           },
           {
@@ -632,7 +632,7 @@ window.CHINESE_STORIES = [
         "english": "Chapter Four",
         "paragraphs": [
           {
-            "zh": "一个韩国的学生说：“我喜欢中国电影，也喜欢中国的米饭。我明年想去中国旅行。”我说：“我也想去中国！我想看看学校、饭馆和有名的饭馆。”",
+            "zh": "一个韩国的学生说：“我喜欢中国电影，也喜欢中国的米饭。我明年想去中国旅行。”我说：“我也想去中国！我想看看学校、饭馆和有名的地方。”",
             "en": "A Korean student said she liked Chinese films and food and wanted to travel to China next year. I said I wanted to go too and see schools, restaurants, and famous places."
           },
           {
@@ -652,8 +652,8 @@ window.CHINESE_STORIES = [
             "en": "Some liked sunshine, some snow, some rain. A British student enjoyed reading and listening to music at home when it rained. I agreed."
           },
           {
-            "zh": "活动下课，我们和新朋友一起出去，在海边走走。天气也是阴天，但是没下雨吗。我们走很慢，说很多中文，也认识很多新朋友。",
-            "en": "After the activity we walked along the sea with our new friends. It was still cloudy but dry. We walked slowly, spoke lots of Chinese, and made many friends."
+            "zh": "活动结束了，我们和新朋友一起去海边走走。天气还是阴天，但是没有下雨。我们走得很慢，说了很多中文，也认识了很多新朋友。",
+            "en": "After the activity ends, we go for a walk by the sea with our new friends. It's still cloudy, but it isn't raining. We walk slowly, speak a lot of Chinese, and meet many new friends."
           },
           {
             "zh": "晚上，我们回到车站。朋友说：“星期六来这里的时候，我有一点儿生气，车很慢。今天我很喜欢，我们认识很多新朋友。”",
@@ -666,6 +666,250 @@ window.CHINESE_STORIES = [
           {
             "zh": "回到家，我打开电脑，给今天认识的朋友写中文。我写：“今天的活动很好玩儿。谢谢你们！我们下个星期也见面吧。”",
             "en": "After getting home I opened my computer and wrote in Chinese to the people we had met: today’s activity was fun, thank you, and let’s meet again next week."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "weekend-match",
+    "title": "周末的篮球",
+    "subtitle": "A Weekend Basketball Game",
+    "mode": 1,
+    "chapters": [
+      {
+        "title": "星期六早上",
+        "english": "Saturday morning",
+        "paragraphs": [
+          {
+            "zh": "星期六早上，我八点起床。今天的天气很好，不冷也不热。我想去公园打篮球。",
+            "en": "On Saturday morning I get up at eight. The weather is good today, neither cold nor hot. I want to go to the park to play basketball."
+          },
+          {
+            "zh": "我给朋友打电话：“你今天有时间吗？我们一起打篮球吧！”他说：“好啊！我每天都跑步，今天想打篮球。”",
+            "en": "I call my friend: ‘Do you have time today? Let's play basketball together!’ He says, ‘Sure! I run every day, and today I want to play basketball.’"
+          },
+          {
+            "zh": "我们十点在公园门口见面。我穿红色的衣服，他穿蓝色的衣服。他的腿比我的腿长，跑得也比我快。",
+            "en": "We meet at the park entrance at ten. I wear red clothes, and he wears blue. His legs are longer than mine, and he runs faster than I do."
+          },
+          {
+            "zh": "公园里有很多人。有的人在跑步，有的人在打网球。两个小朋友跟爸爸一起踢足球。",
+            "en": "There are lots of people in the park. Some are running, some are playing tennis. Two children are playing soccer with their dad."
+          }
+        ]
+      },
+      {
+        "title": "中午",
+        "english": "At noon",
+        "paragraphs": [
+          {
+            "zh": "十二点了，我们都很累，也很饿。朋友问：“你想吃牛排还是汉堡？”我说：“汉堡吧，我还想吃薯条。”",
+            "en": "It's twelve o'clock. We're both tired and hungry. My friend asks, ‘Do you want steak or a hamburger?’ I say, ‘A hamburger. I'd also like some fries.’"
+          },
+          {
+            "zh": "公园附近有一家饭馆。我们走进去，点了两个汉堡、两份薯条和两杯水。",
+            "en": "There is a restaurant near the park. We go inside and order two hamburgers, two portions of fries and two glasses of water."
+          },
+          {
+            "zh": "朋友说：“这里的汉堡真好吃！明天我们还来吗？”我笑了：“明天我要打扫房间。下午可以来。”",
+            "en": "My friend says, ‘The hamburgers here are really good! Shall we come again tomorrow?’ I smile: ‘Tomorrow I have to clean my room. I can come in the afternoon.’"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "new-apartment",
+    "title": "我的新家",
+    "subtitle": "My New Home",
+    "mode": 1,
+    "chapters": [
+      {
+        "title": "看房子",
+        "english": "Looking at an apartment",
+        "paragraphs": [
+          {
+            "zh": "今天下午，我和女朋友一起去看房子。房子离公司很近，旁边还有一家超市。",
+            "en": "This afternoon my girlfriend and I go to look at an apartment. It's very close to the company, and there's a supermarket next to it."
+          },
+          {
+            "zh": "房子有一个客厅、两个卧室、一个厨房和一个卫生间。客厅很大，厨房也很干净。",
+            "en": "The apartment has a living room, two bedrooms, a kitchen and a bathroom. The living room is large, and the kitchen is clean too."
+          },
+          {
+            "zh": "她说：“我喜欢这个客厅。我们可以在这里看电影，也可以跟朋友聊天。”我说：“我也喜欢。你觉得卧室怎么样？”",
+            "en": "She says, ‘I like this living room. We can watch movies here and chat with friends.’ I say, ‘I like it too. What do you think of the bedrooms?’"
+          },
+          {
+            "zh": "她走进卧室，打开窗户，说：“这里很凉快。那边的树很好看。”",
+            "en": "She walks into the bedroom, opens the window and says, ‘It's pleasantly cool here. The trees over there look lovely.’"
+          }
+        ]
+      },
+      {
+        "title": "新东西",
+        "english": "New things",
+        "paragraphs": [
+          {
+            "zh": "星期天，我们去商场买东西。她想买一张桌子和两把椅子。我想买一盏灯。",
+            "en": "On Sunday we go to the mall to buy things. She wants a table and two chairs. I want a lamp."
+          },
+          {
+            "zh": "商场里有很多灯。白色的灯很漂亮，黑色的灯更便宜。我们买了黑色的灯。",
+            "en": "There are lots of lamps at the mall. The white lamp is pretty, and the black lamp is cheaper. We buy the black lamp."
+          },
+          {
+            "zh": "晚上，我们回到新家。我在厨房做饭，她在客厅打扫。吃完晚饭，我们坐在沙发上聊天。",
+            "en": "In the evening we return to our new home. I cook in the kitchen, and she cleans the living room. After dinner we sit on the sofa and chat."
+          },
+          {
+            "zh": "她问：“你高兴吗？”我说：“当然！这里是我们的家了。”",
+            "en": "She asks, ‘Are you happy?’ I say, ‘Of course! This is our home now.’"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "directions",
+    "title": "银行在哪儿",
+    "subtitle": "Where Is the Bank?",
+    "mode": 1,
+    "chapters": [
+      {
+        "title": "出门",
+        "english": "Going out",
+        "paragraphs": [
+          {
+            "zh": "今天上午，我想去银行。我的朋友在这里工作，他知道银行在哪儿。",
+            "en": "This morning I want to go to the bank. My friend works here and knows where it is."
+          },
+          {
+            "zh": "我问他：“请问，从这里到银行怎么走？”他说：“先沿这条路一直向前走，到第二个路口向右拐。”",
+            "en": "I ask him, ‘Excuse me, how do I get to the bank from here?’ He says, ‘First go straight along this road, then turn right at the second intersection.’"
+          },
+          {
+            "zh": "我问：“银行离路口远吗？”他说：“不远。银行在书店和饭馆中间。书店对面是一个加油站。”",
+            "en": "I ask, ‘Is the bank far from the intersection?’ He says, ‘Not far. The bank is between the bookstore and the restaurant. Across from the bookstore is a gas station.’"
+          },
+          {
+            "zh": "我走到路口，看到一家书店。书店旁边有饭馆，可是我没看到银行。",
+            "en": "I reach the intersection and see a bookstore. There is a restaurant next to it, but I don't see the bank."
+          }
+        ]
+      },
+      {
+        "title": "问路",
+        "english": "Asking directions",
+        "paragraphs": [
+          {
+            "zh": "我问一个老人：“您好，请问银行在哪儿？”老人说：“你走错了。银行在那边，不在这边。”",
+            "en": "I ask an older man, ‘Hello, excuse me, where is the bank?’ He says, ‘You've gone the wrong way. The bank is over there, not on this side.’"
+          },
+          {
+            "zh": "他跟我一起走到银行门口。我说：“谢谢您！”他说：“不客气。”",
+            "en": "He walks with me to the bank entrance. I say, ‘Thank you!’ He says, ‘You're welcome.’"
+          },
+          {
+            "zh": "下午，我给朋友打电话：“我找到银行了！你晚上想一起吃饭吗？”他说：“好啊！”",
+            "en": "In the afternoon I call my friend: ‘I found the bank! Would you like to have dinner together tonight?’ He says, ‘Sure!’"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "season-trip",
+    "title": "四个季节",
+    "subtitle": "Four Seasons",
+    "mode": 1,
+    "chapters": [
+      {
+        "title": "春天和夏天",
+        "english": "Spring and summer",
+        "paragraphs": [
+          {
+            "zh": "我的家人喜欢春天。春天不太冷，也不太热。我们经常一起去公园看花。",
+            "en": "My family likes spring. It isn't too cold or too hot. We often go to the park together to see flowers."
+          },
+          {
+            "zh": "我最喜欢夏天。夏天很热，我可以去海边游泳。我的哥哥喜欢坐船，妹妹喜欢吃西瓜。",
+            "en": "I like summer best. It's hot, and I can go swimming at the seaside. My older brother likes taking boats, and my younger sister likes eating watermelon."
+          },
+          {
+            "zh": "有时候我们去海边的饭馆吃午饭。那里的鱼很好吃，果汁也很好喝。",
+            "en": "Sometimes we have lunch at a seaside restaurant. The fish there is delicious, and the juice is good too."
+          }
+        ]
+      },
+      {
+        "title": "秋天和冬天",
+        "english": "Autumn and winter",
+        "paragraphs": [
+          {
+            "zh": "爸爸喜欢秋天。秋天天气凉快，他经常早上出门跑步。妈妈喜欢在家喝茶、读书。",
+            "en": "Dad likes autumn. The weather is pleasantly cool, and he often goes out running in the morning. Mom likes drinking tea and reading at home."
+          },
+          {
+            "zh": "冬天很冷，有时候还下雪。我出门的时候穿毛衣、外套，也戴帽子和围巾。",
+            "en": "Winter is cold, and sometimes it also snows. When I go out, I wear a sweater and jacket, and also a hat and scarf."
+          },
+          {
+            "zh": "星期天晚上，我们一家人在厨房做饭。爸爸做牛肉，妈妈做汤。我和妹妹打扫客厅。",
+            "en": "On Sunday evening our family cooks in the kitchen. Dad makes beef, Mom makes soup, and my younger sister and I clean the living room."
+          },
+          {
+            "zh": "吃饭的时候，妹妹问：“你们明年想去哪儿旅行？”我说：“夏天去海边，冬天在家。怎么样？”大家都笑了。",
+            "en": "During dinner my younger sister asks, ‘Where do you want to travel next year?’ I say, ‘To the seaside in summer, and stay home in winter. How about that?’ Everyone laughs."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fruit-dinner",
+    "title": "朋友来吃饭",
+    "subtitle": "Friends Come for Dinner",
+    "mode": 1,
+    "chapters": [
+      {
+        "title": "买水果",
+        "english": "Buying fruit",
+        "paragraphs": [
+          {
+            "zh": "今天晚上我的两个朋友要来我家吃饭。下午我去超市买菜和水果。",
+            "en": "Two of my friends are coming to my home for dinner tonight. In the afternoon I go to the supermarket to buy vegetables and fruit."
+          },
+          {
+            "zh": "超市里有苹果、香蕉、西瓜、芒果和菠萝。我问服务员：“这个芒果甜吗？”她说：“很甜，你可以尝一下儿。”",
+            "en": "The supermarket has apples, bananas, watermelons, mangoes and pineapples. I ask the attendant, ‘Is this mango sweet?’ She says, ‘Very sweet. You can have a taste.’"
+          },
+          {
+            "zh": "我尝了一口，真的很甜。我买了两个芒果、一些蔬菜和一些牛肉。",
+            "en": "I try a bite, and it really is sweet. I buy two mangoes, a little bit of vegetables and some beef."
+          }
+        ]
+      },
+      {
+        "title": "一起做饭",
+        "english": "Cooking together",
+        "paragraphs": [
+          {
+            "zh": "六点，朋友们来了。一个朋友拿了红酒，另一个朋友拿了一个西瓜。",
+            "en": "At six my friends arrive. One brings red wine, and the other brings a watermelon."
+          },
+          {
+            "zh": "我们一起在厨房做饭。我做牛肉，她做蔬菜，他做汤。朋友问：“你喜欢吃辣的吗？”我说：“喜欢，不要太辣就好。”",
+            "en": "We cook together in the kitchen. I make beef, she makes vegetables, and he makes soup. My friend asks, ‘Do you like spicy food?’ I say, ‘Yes, as long as it's not too spicy.’"
+          },
+          {
+            "zh": "我们拿了三个盘子、三个碗和三双筷子。晚饭很好吃，汤有一点儿咸。",
+            "en": "We get three plates, three bowls and three pairs of chopsticks. Dinner is delicious, and the soup is a little salty."
+          },
+          {
+            "zh": "晚饭后，我们吃水果，一边喝茶一边聊天。朋友说：“今天真高兴！下次来我家吃饭吧。”",
+            "en": "After dinner we eat fruit and chat while drinking tea. My friend says, ‘I'm really happy today! Come to my place for dinner next time.’"
           }
         ]
       }
