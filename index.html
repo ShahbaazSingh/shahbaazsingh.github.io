@@ -15,7 +15,7 @@ const phrases=[...lookup.keys()].filter(w=>!w.includes('…')).sort((a,b)=>b.len
 function tokenize(text){let i=0,out=[];while(i<text.length){let ch=text[i];if(!/\p{Script=Han}/u.test(ch)){out.push({text:ch,plain:true});i++;continue}let word=phrases.find(w=>text.startsWith(w,i))||ch;out.push({text:word});i+=word.length;}return out}
 function sentenceAt(paragraph,offset){let text=paragraph.zh;let start=offset,end=offset;while(start>0&&!/[。！？!?；;]/.test(text[start-1]))start--;while(end<text.length&&!/[。！？!?；;]/.test(text[end]))end++;return text.slice(start,Math.min(text.length,end+1)).trim()}
 function sentenceEnglish(paragraph,sentence){if(paragraph.sentences){let item=paragraph.sentences.find(x=>x.zh===sentence);if(item)return item.en;}return paragraph.en||'Open the paragraph translation to read the meaning in context.'}
-function renderRules(sentence,word){let matches=notes.structures.filter(r=>sentence.includes(r.match)&&(!r.word||r.word===word));return matches.slice(0,5)}
+function renderRules(sentence,word){let matches=notes.structures.filter(r=>sentence.includes(r.match)&&(!r.word||r.word===word)&& (r.word||r.match===word||r.match.length>1));return matches.slice(0,5)}
 function el(tag,cls,text){let a=document.createElement(tag);if(cls)a.className=cls;if(text!==undefined)a.textContent=text;return a}
 function openWord(word,paragraph,offset){let entry=lookup.get(word),detail=notes.words[word]||{}; lastFocused=document.activeElement;let sentence=sentenceAt(paragraph,offset);
 $('sheetWord').textContent=word;$('sheetPy').textContent=detail.pinyin||entry?.pinyin||'Pinyin unavailable';
@@ -23,7 +23,7 @@ $('sheetMeaning').textContent=detail.definition||entry?.meaning||'This expressio
 $('sheetUsage').textContent=detail.usage|| (entry?'Meaning from your Anki export. See the independent example below for how this word is used.':'Not in the current vocabulary database. Add a reviewed definition and pronunciation before relying on this explanation.');
 $('sheetSource').textContent=entry?.inDeck?'Studied • '+[...new Set((entry.senses||[]).map(s=>s.source))].join(' / ')+' • Anki senses: '+entry.meaning:'Supplemental / not in your Anki decks';
 $('sheetExample').textContent=detail.example?.zh||'No independent example has been added for this word yet.';
-$('sheetExampleEN').textContent=detail.example?.en||'The dictionary needs a separately written example and translation.';
+$('sheetExampleEN').textContent=detail.example?.en||'No reviewed translation available.';
 let rules=$('sheetGrammar');rules.replaceChildren();let selected=[];
 if(detail.grammar)selected.push({title:'How this word works',explanation:detail.grammar});
 selected.push(...renderRules(sentence,word));
@@ -32,13 +32,13 @@ selected.forEach(r=>{let box=el('div','rule');box.append(el('strong','',r.title)
 $('sheet').classList.remove('hidden');$('backdrop').classList.remove('hidden');document.body.classList.add('sheet-open');$('close').focus();}
 let lastFocused=null;
 function close(){ if($('sheet').classList.contains('hidden'))return; $('sheet').classList.add('hidden');$('backdrop').classList.add('hidden');document.body.classList.remove('sheet-open');lastFocused?.focus();lastFocused=null}
-$('close').onclick=close;$('backdrop').onclick=close;window.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+$('close').onclick=close;$('backdrop').onclick=close;window.addEventListener('keydown',e=>{if(e.key==='Escape')close();if(e.key==='Tab'&&!$('sheet').classList.contains('hidden')){e.preventDefault();$('close').focus()}});
 const picker=$('storyPicker');
 for(const [i,s] of library.entries()){let option=el('option','',`${i+1}. ${s.title} — ${s.subtitle}`);option.value=String(i);picker.append(option)}
 let active=0;
-try{const remembered=localStorage.getItem('chineseReaderActiveStory');if(remembered!==null&&Number(remembered)>=0&&Number(remembered)<library.length)active=Number(remembered)}catch(e){}
+try{const remembered=localStorage.getItem('chineseReaderActiveStory');if(remembered!==null&&Number.isInteger(Number(remembered))&&Number(remembered)>=0&&Number(remembered)<library.length)active=Number(remembered)}catch(e){}
 function showStory(index){
- active=index;const story=library[active];picker.value=String(index);
+ if(!Number.isInteger(index)||index<0||index>=library.length)return;close();active=index;const story=library[active];picker.value=String(index);
  try{localStorage.setItem('chineseReaderActiveStory',String(index))}catch(e){}
  $('heading').replaceChildren(el('div','eyebrow','Chinese reading practice'),el('h1','',story.title),el('h2','',story.subtitle));
  $('story').replaceChildren();$('chapterNav').replaceChildren();

@@ -13146,6 +13146,18 @@ window.CHINESE_VOCABULARY = {
       "pinyin": "nà tiān",
       "meaning": "that day",
       "inDeck": false
+    },
+    {
+      "word": "里",
+      "pinyin": "lǐ",
+      "meaning": "inside; in",
+      "inDeck": false
+    },
+    {
+      "word": "二",
+      "pinyin": "èr",
+      "meaning": "two; used in numbers and ordinals",
+      "inDeck": false
     }
   ]
 };
